@@ -6,14 +6,14 @@ Run command line as administrator, the installation commands is
 
 ```shell
 tlmgr option repository http://mirror.ctan.org/systems/texlive/tlnet
-tlmgr install elegantpaper
+tlmgr install elegantnote
 ```
 
 If you want to update or uninstall package, you can use 
 
 ```shell
-tlmgr update elegantpaper
-tlmgr uninstall elegantpaper 
+tlmgr update elegantnote
+tlmgr uninstall elegantnote 
 ```
 
 ## Package Mananger Method

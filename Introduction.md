@@ -8,6 +8,9 @@ With the advice and inspiration of some friends, we redesigned the new ElegantNo
 + different devices: Pad (default), Kindle, PC (double-page) and normal (A4);
 + 5 color themes: green (default), cyan, blue, sakura, black;
 + languages support: Chinese (default), English;
-+ support PDFLaTeX and XeLaTeX ;
++ support `PDFLaTeX` and `XeLaTeX` ;
 + prettier captions, list environments, and uniﬁed fonts.
 
+by @[ddswhu](https://ddswhu.me/)
+
+____
