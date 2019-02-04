@@ -25,7 +25,7 @@
     * [Theorem Class Environments](https://github.com/ElegantLaTeX/ElegantNote/wiki/Theorem Class Environments)
 * [Minimal Example](https://github.com/ElegantLaTeX/ElegantNote/wiki/Minimal Example)
 
-## Communication/相关链接
+## Links/相关链接
 
 * [Homepage](https://elegantlatex.org/)
 * [CTAN](https://ctan.org/pkg/elegantnote)
@@ -37,6 +37,6 @@
 
 ## Information/信息
 
-Author/作者：Dongsheng Deng
-Page/主页：https://ddswhu.me/
+Author/作者：[Dongsheng Deng](https://github.com/EthanDeng)
+Page/主页：[https://ddswhu.me/](https://ddswhu.me/)
 
