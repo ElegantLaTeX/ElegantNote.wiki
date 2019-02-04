@@ -1,1 +1,1 @@
-<center><img src="./logo/ElegantLaTeX-new.png" width="200"></center>
+<center><img src="https://github.com/ElegantLaTeX/ElegantLaTeX.org/raw/master/logo/ElegantLaTeX-new.png" width="200"></center>
