@@ -35,7 +35,7 @@
 
 * [Github](https://github.com/ElegantLaTeX/ElegantNote)
 * [CTAN](https://ctan.org/pkg/elegantnote)
-* [Email](elegantlatex2e@gmail.com)
+* [Email](mailto:elegantlatex2e@gmail.com)
 * [Issues](https://github.com/ElegantLaTeX/ElegantNote/issues/new)
 * [Pull Request](https://github.com/ElegantLaTeX/ElegantNote/compare)
 * [ElegantLaTeX](https://elegantlatex.org/)
