@@ -15,3 +15,4 @@ ElegantNote is designed for Notes. Just enjoy it! If you have any questions, sug
 
 This work is released under the LaTeX Project Public License, v1.3c or later. 
 
+____

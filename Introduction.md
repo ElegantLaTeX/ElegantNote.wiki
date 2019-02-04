@@ -11,6 +11,4 @@ With the advice and inspiration of some friends, we redesigned the new ElegantNo
 + support `PDFLaTeX` and `XeLaTeX` ;
 + prettier captions, list environments, and uniﬁed fonts.
 
-by @[ddswhu](https://ddswhu.me/)
-
 ____
