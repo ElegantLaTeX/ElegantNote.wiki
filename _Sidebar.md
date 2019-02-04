@@ -27,17 +27,16 @@
     * [Compilation Methods](https://github.com/ElegantLaTeX/ElegantNote/wiki/CompilationMethods)
     * [Theorem Class Environments](https://github.com/ElegantLaTeX/ElegantNote/wiki/TheoremClassEnvironments)
 * [Minimal Example](https://github.com/ElegantLaTeX/ElegantNote/wiki/MinimalExample)
-* 作者
-    * [Github@ddswhu](https://github.com/EthanDeng)
-    * [Page@ddswhu](https://ddswhu.me/)
+* Author
+    * [Github](https://github.com/EthanDeng)
+    * [Homepage](https://ddswhu.me/)
 
 ## Links/相关链接
 
-* [Homepage](https://elegantlatex.org/)
-* [CTAN](https://ctan.org/pkg/elegantnote)
 * [Github](https://github.com/ElegantLaTeX/ElegantNote)
+* [CTAN](https://ctan.org/pkg/elegantnote)
 * [Email](elegantlatex2e@gmail.com)
-* [Submit an issue](https://github.com/ElegantLaTeX/ElegantNote/issues/new)
-* [Open a pull request](https://github.com/ElegantLaTeX/ElegantNote/compare)
-
+* [Issues](https://github.com/ElegantLaTeX/ElegantNote/issues/new)
+* [Pull Request](https://github.com/ElegantLaTeX/ElegantNote/compare)
+* [ElegantLaTeX](https://elegantlatex.org/)
 
