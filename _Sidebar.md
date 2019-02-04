@@ -1,4 +1,4 @@
-## 中文文档
+## 中文版本
 
 * [模板介绍](https://github.com/ElegantLaTeX/ElegantNote/wiki/介绍)
 * 模板使用
@@ -12,10 +12,10 @@
 * [示例](https://github.com/ElegantLaTeX/ElegantNote/wiki/最小示例)
 
 
-## 英文文档
+## English Version
 
 * [Introduction](https://github.com/ElegantLaTeX/ElegantNote/wiki/Introduction)
-* 模板使用
+* Features Overview
     * [Installation](https://github.com/ElegantLaTeX/ElegantNote/wiki/Installation)
     * [Good for Eye Mode](https://github.com/ElegantLaTeX/ElegantNote/wiki/GoodforEyeMode)
     * [Device Options](https://github.com/ElegantLaTeX/ElegantNote/wiki/DeviceOptions)
