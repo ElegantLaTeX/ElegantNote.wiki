@@ -10,8 +10,9 @@
     * [编译方式](https://github.com/ElegantLaTeX/ElegantNote/wiki/编译方式)
     * [定理类环境](https://github.com/ElegantLaTeX/ElegantNote/wiki/定理类环境)
 * [示例](https://github.com/ElegantLaTeX/ElegantNote/wiki/最小示例)
-* [Github@ddswhu](https://github.com/EthanDeng)
-* [主页@ddswhu](https://ddswhu.me/)
+* 作者
+    * [Github](https://github.com/EthanDeng)
+    * [个人主页](https://ddswhu.me/)
 
 
 ## English Version
@@ -26,8 +27,9 @@
     * [Compilation Methods](https://github.com/ElegantLaTeX/ElegantNote/wiki/CompilationMethods)
     * [Theorem Class Environments](https://github.com/ElegantLaTeX/ElegantNote/wiki/TheoremClassEnvironments)
 * [Minimal Example](https://github.com/ElegantLaTeX/ElegantNote/wiki/MinimalExample)
-* [Github@ddswhu](https://github.com/EthanDeng)
-* [Page@ddswhu](https://ddswhu.me/)
+* 作者
+    * [Github@ddswhu](https://github.com/EthanDeng)
+    * [Page@ddswhu](https://ddswhu.me/)
 
 ## Links/相关链接
 
