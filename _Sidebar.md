@@ -17,13 +17,13 @@
 * [Introduction](https://github.com/ElegantLaTeX/ElegantNote/wiki/Introduction)
 * 模板使用
     * [Installation](https://github.com/ElegantLaTeX/ElegantNote/wiki/Installation)
-    * [Good for Eye Mode](https://github.com/ElegantLaTeX/ElegantNote/wiki/Good for Eye Mode)
-    * [Device Options](https://github.com/ElegantLaTeX/ElegantNote/wiki/Device Options)
-    * [Color Themes](https://github.com/ElegantLaTeX/ElegantNote/wiki/Color Themes)
+    * [Good for Eye Mode](https://github.com/ElegantLaTeX/ElegantNote/wiki/GoodforEyeMode)
+    * [Device Options](https://github.com/ElegantLaTeX/ElegantNote/wiki/DeviceOptions)
+    * [Color Themes](https://github.com/ElegantLaTeX/ElegantNote/wiki/ColorThemes)
     * [Languages](https://github.com/ElegantLaTeX/ElegantNote/wiki/Languages)
-    * [Compilation Methods](https://github.com/ElegantLaTeX/ElegantNote/wiki/Compilation Methods)
-    * [Theorem Class Environments](https://github.com/ElegantLaTeX/ElegantNote/wiki/Theorem Class Environments)
-* [Minimal Example](https://github.com/ElegantLaTeX/ElegantNote/wiki/Minimal Example)
+    * [Compilation Methods](https://github.com/ElegantLaTeX/ElegantNote/wiki/CompilationMethods)
+    * [Theorem Class Environments](https://github.com/ElegantLaTeX/ElegantNote/wiki/TheoremClassEnvironments)
+* [Minimal Example](https://github.com/ElegantLaTeX/ElegantNote/wiki/MinimalExample)
 
 ## Links/相关链接
 
