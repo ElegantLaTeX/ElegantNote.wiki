@@ -1,27 +1,42 @@
 ## 中文文档
 
-* [介绍](https://github.com/ElegantLaTeX/ElegantNote/wiki/Introduction)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [模板介绍](https://github.com/ElegantLaTeX/ElegantNote/wiki/介绍)
+* 模板使用
+    * [安装说明](https://github.com/ElegantLaTeX/ElegantNote/wiki/安装)
+    * [护眼模式](https://github.com/ElegantLaTeX/ElegantNote/wiki/护眼模式)
+    * [设备选择](https://github.com/ElegantLaTeX/ElegantNote/wiki/设备选择)
+    * [颜色主题](https://github.com/ElegantLaTeX/ElegantNote/wiki/颜色主题)
+    * [语言模式](https://github.com/ElegantLaTeX/ElegantNote/wiki/语言模式)
+    * [编译方式](https://github.com/ElegantLaTeX/ElegantNote/wiki/编译方式)
+    * [定理类环境](https://github.com/ElegantLaTeX/ElegantNote/wiki/定理类环境)
+* [示例](https://github.com/ElegantLaTeX/ElegantNote/wiki/最小示例)
+
 
 ## 英文文档
 
 * [Introduction](https://github.com/ElegantLaTeX/ElegantNote/wiki/Introduction)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* 模板使用
+    * [Installation](https://github.com/ElegantLaTeX/ElegantNote/wiki/Installation)
+    * [Good for Eye Mode](https://github.com/ElegantLaTeX/ElegantNote/wiki/Good for Eye Mode)
+    * [Device Options](https://github.com/ElegantLaTeX/ElegantNote/wiki/Device Options)
+    * [Color Themes](https://github.com/ElegantLaTeX/ElegantNote/wiki/Color Themes)
+    * [Languages](https://github.com/ElegantLaTeX/ElegantNote/wiki/Languages)
+    * [Compilation Methods](https://github.com/ElegantLaTeX/ElegantNote/wiki/Compilation Methods)
+    * [Theorem Class Environments](https://github.com/ElegantLaTeX/ElegantNote/wiki/Theorem Class Environments)
+* [Minimal Example](https://github.com/ElegantLaTeX/ElegantNote/wiki/Minimal Example)
 
-## Communication
+## Communication/相关链接
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [Homepage](https://elegantlatex.org/)
+* [CTAN](https://ctan.org/pkg/elegantnote)
+* [Github](https://github.com/ElegantLaTeX/ElegantNote)
+* [Email](elegantlatex2e@gmail.com)
+* [Submit an issue](https://github.com/ElegantLaTeX/ElegantNote/issues/new)
+* [Open a pull request](https://github.com/ElegantLaTeX/ElegantNote/compare)
 
-## Information
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+## Information/信息
 
-作者：EyreFree
-链接：https://juejin.im/post/5a3216c8f265da43333e6b54
-来源：掘金
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
+Author/作者：Dongsheng Deng
+Page/主页：https://ddswhu.me/
+
